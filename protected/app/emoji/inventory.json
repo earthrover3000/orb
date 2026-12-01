@@ -36,15 +36,9 @@
   "asset": true
  },
  {
-  "glyph": "🔘",
-  "cps": "1f518",
-  "count": 5,
-  "asset": true
- },
- {
   "glyph": "🧭",
   "cps": "1f9ed",
-  "count": 4,
+  "count": 5,
   "asset": true
  },
  {
@@ -78,6 +72,12 @@
   "asset": true
  },
  {
+  "glyph": "🌱",
+  "cps": "1f331",
+  "count": 2,
+  "asset": true
+ },
+ {
   "glyph": "🎚️",
   "cps": "1f39a-fe0f",
   "count": 2,
@@ -96,8 +96,8 @@
   "asset": true
  },
  {
-  "glyph": "📟",
-  "cps": "1f4df",
+  "glyph": "📦",
+  "cps": "1f4e6",
   "count": 2,
   "asset": true
  },
@@ -110,6 +110,12 @@
  {
   "glyph": "🔄",
   "cps": "1f504",
+  "count": 2,
+  "asset": true
+ },
+ {
+  "glyph": "🔘",
+  "cps": "1f518",
   "count": 2,
   "asset": true
  },
@@ -128,6 +134,12 @@
  {
   "glyph": "🖥️",
   "cps": "1f5a5-fe0f",
+  "count": 2,
+  "asset": true
+ },
+ {
+  "glyph": "🛸",
+  "cps": "1f6f8",
   "count": 2,
   "asset": true
  },
@@ -152,12 +164,6 @@
  {
   "glyph": "🌰",
   "cps": "1f330",
-  "count": 1,
-  "asset": true
- },
- {
-  "glyph": "🌱",
-  "cps": "1f331",
   "count": 1,
   "asset": true
  },
@@ -234,6 +240,18 @@
   "asset": true
  },
  {
+  "glyph": "💾",
+  "cps": "1f4be",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "💿",
+  "cps": "1f4bf",
+  "count": 1,
+  "asset": true
+ },
+ {
   "glyph": "📊",
   "cps": "1f4ca",
   "count": 1,
@@ -246,14 +264,14 @@
   "asset": true
  },
  {
-  "glyph": "📦",
-  "cps": "1f4e6",
+  "glyph": "📒",
+  "cps": "1f4d2",
   "count": 1,
   "asset": true
  },
  {
-  "glyph": "📱",
-  "cps": "1f4f1",
+  "glyph": "📟",
+  "cps": "1f4df",
   "count": 1,
   "asset": true
  },
@@ -264,20 +282,26 @@
   "asset": true
  },
  {
-  "glyph": "📺",
-  "cps": "1f4fa",
-  "count": 1,
-  "asset": true
- },
- {
   "glyph": "🔀",
   "cps": "1f500",
   "count": 1,
   "asset": true
  },
  {
+  "glyph": "🔤",
+  "cps": "1f524",
+  "count": 1,
+  "asset": true
+ },
+ {
   "glyph": "🔬",
   "cps": "1f52c",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "🕯️",
+  "cps": "1f56f-fe0f",
   "count": 1,
   "asset": true
  },
@@ -300,8 +324,20 @@
   "asset": true
  },
  {
+  "glyph": "🗓️",
+  "cps": "1f5d3-fe0f",
+  "count": 1,
+  "asset": true
+ },
+ {
   "glyph": "🚩",
   "cps": "1f6a9",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "🚪",
+  "cps": "1f6aa",
   "count": 1,
   "asset": true
  },
@@ -314,12 +350,6 @@
  {
   "glyph": "🛠️",
   "cps": "1f6e0-fe0f",
-  "count": 1,
-  "asset": true
- },
- {
-  "glyph": "🛸",
-  "cps": "1f6f8",
   "count": 1,
   "asset": true
  },
@@ -402,12 +432,6 @@
   "asset": true
  },
  {
-  "glyph": "🪧",
-  "cps": "1faa7",
-  "count": 1,
-  "asset": true
- },
- {
   "glyph": "🫘",
   "cps": "1fad8",
   "count": 1,
@@ -440,6 +464,12 @@
  {
   "glyph": "❌",
   "cps": "274c",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "❤️‍🩹",
+  "cps": "2764-fe0f-200d-1fa79",
   "count": 1,
   "asset": true
  },
