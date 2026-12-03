@@ -240,6 +240,12 @@
   "asset": true
  },
  {
+  "glyph": "💰",
+  "cps": "1f4b0",
+  "count": 1,
+  "asset": true
+ },
+ {
   "glyph": "💾",
   "cps": "1f4be",
   "count": 1,
