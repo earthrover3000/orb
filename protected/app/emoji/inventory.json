@@ -1,14 +1,14 @@
 [
  {
-  "glyph": "⭐",
-  "cps": "2b50",
-  "count": 33,
+  "glyph": "🧪",
+  "cps": "1f9ea",
+  "count": 37,
   "asset": true
  },
  {
-  "glyph": "🧪",
-  "cps": "1f9ea",
-  "count": 31,
+  "glyph": "⭐",
+  "cps": "2b50",
+  "count": 33,
   "asset": true
  },
  {
@@ -170,6 +170,12 @@
  {
   "glyph": "🌾",
   "cps": "1f33e",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "🍄",
+  "cps": "1f344",
   "count": 1,
   "asset": true
  },
@@ -428,6 +434,12 @@
  {
   "glyph": "🧮",
   "cps": "1f9ee",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "🧳",
+  "cps": "1f9f3",
   "count": 1,
   "asset": true
  },
