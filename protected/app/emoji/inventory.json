@@ -24,12 +24,6 @@
   "asset": true
  },
  {
-  "glyph": "🧭",
-  "cps": "1f9ed",
-  "count": 6,
-  "asset": true
- },
- {
   "glyph": "🎯",
   "cps": "1f3af",
   "count": 5,
@@ -39,6 +33,18 @@
   "glyph": "🔗",
   "cps": "1f517",
   "count": 5,
+  "asset": true
+ },
+ {
+  "glyph": "🔘",
+  "cps": "1f518",
+  "count": 5,
+  "asset": true
+ },
+ {
+  "glyph": "🧭",
+  "cps": "1f9ed",
+  "count": 4,
   "asset": true
  },
  {
@@ -62,18 +68,6 @@
  {
   "glyph": "🔍",
   "cps": "1f50d",
-  "count": 3,
-  "asset": true
- },
- {
-  "glyph": "🔘",
-  "cps": "1f518",
-  "count": 3,
-  "asset": true
- },
- {
-  "glyph": "🕛",
-  "cps": "1f55b",
   "count": 3,
   "asset": true
  },
@@ -138,14 +132,14 @@
   "asset": true
  },
  {
-  "glyph": "🖥️",
-  "cps": "1f5a5-fe0f",
+  "glyph": "🕛",
+  "cps": "1f55b",
   "count": 2,
   "asset": true
  },
  {
-  "glyph": "🛸",
-  "cps": "1f6f8",
+  "glyph": "🖥️",
+  "cps": "1f5a5-fe0f",
   "count": 2,
   "asset": true
  },
@@ -374,6 +368,12 @@
  {
   "glyph": "🛠️",
   "cps": "1f6e0-fe0f",
+  "count": 1,
+  "asset": true
+ },
+ {
+  "glyph": "🛸",
+  "cps": "1f6f8",
   "count": 1,
   "asset": true
  },
